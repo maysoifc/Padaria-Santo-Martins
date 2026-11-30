@@ -17,7 +17,7 @@ Integrado ao Ensino Médio\
 -   [Documentação (esse documento)](https://github.com/maysoifc/Padaria-Santo-Martins.git)
 -   Backend: [Repositório](https://github.com/maysoifc/padaria-bancodados.git) e [Publicação](https://backend-padaria.class.fabricadesoftware.ifc.edu.br/admin/)
 -   Frontend: [Repositório](https://github.com/maysoifc/padaria-martins.git) e [Publicação](https://frontend-padaria.class.fabricadesoftware.ifc.edu.br/)
-- Frontend admin:](frontend-padaria.class.fabricadesoftware.ifc.edu.br/admin)
+- Frontend admin:[Publicação](frontend-padaria.class.fabricadesoftware.ifc.edu.br/admin)
 - Usuário admin: admin@admin.com
 - Senha: admin123
 - Usuaário cliente: ed8@gmail.com
