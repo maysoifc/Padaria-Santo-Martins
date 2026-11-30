@@ -14,11 +14,14 @@ Integrado ao Ensino Médio\
 - [Mayara da Silva Oliveira](github.com/maysoifc)
 
 **Links do projeto:**
--   [Documentação (esse documento)](github.com/marcoandre/pi-modelo)
+-   [Documentação (esse documento)](https://github.com/maysoifc/Padaria-Santo-Martins.git)
 -   Backend: [Repositório](https://github.com/maysoifc/padaria-bancodados.git) e [Publicação](https://backend-padaria.class.fabricadesoftware.ifc.edu.br/admin/)
 -   Frontend: [Repositório](https://github.com/maysoifc/padaria-martins.git) e [Publicação](https://frontend-padaria.class.fabricadesoftware.ifc.edu.br/)
-
-
+- Frontend admin:](frontend-padaria.class.fabricadesoftware.ifc.edu.br/admin)
+- Usuário admin: admin@admin.com
+- Senha: admin123
+- Usuaário cliente: ed8@gmail.com
+- Senha: !Ed123
 **Planilha de acompanhamento:** [Acessar
 planilha](https://docs.google.com/spreadsheets/d/1bSb1-S9qOf46fNH8quyoFpcjcTuBMj_EdSPchOuFULY/edit?usp=sharing)
 
