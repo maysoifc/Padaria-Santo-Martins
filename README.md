@@ -1199,7 +1199,7 @@ ficam dentro dele.
 
 ------------------------------------------------------------------------
 
-### ## 9.[3:] Interface: cardápio, carrinho e fluxo de compras
+### 9.3 Interface: cardápio, carrinho e fluxo de compras
 
 Esta seção complementa a descrição da interface e dos requisitos do
 sistema com as funcionalidades demonstradas nas telas de cardápio,
@@ -9451,3 +9451,26 @@ deve configurar esse model como `AUTH_USER_MODEL`.
     `is_superuser` e `date_joined`.
 
 ------------------------------------------------------------------------
+
+
+### Melhorias futuras e funcionalidades pendentes
+
+Apesar das funcionalidades já desenvolvidas, o projeto Padaria Martins ainda possui melhorias planejadas para ampliar sua integração, segurança e experiência de uso.
+
+Funcionalidades a implementar
+
+- Integração com banco de imagens: conectar o sistema a um serviço de armazenamento e gerenciamento de imagens para produtos e perfis. Atualmente, algumas funcionalidades possuem apenas demonstrações.
+
+- Login com Google: implementar autenticação por meio de uma conta Google, oferecendo uma alternativa ao cadastro tradicional por e-mail e senha.
+
+- Sistema de notificações: implementar o envio de notificações aos usuários sobre atualizações de pedidos, promoções, novidades e cupons de fidelidade.
+
+- Integração com pagamentos reais: substituir as simulações atuais por uma integração com um serviço de pagamento seguro.
+
+- Aprimoramento da experiência administrativa: ampliar os recursos do painel administrativo para facilitar o gerenciamento de produtos, pedidos, usuários e promoções.
+
+- Testes e validações: ampliar os testes de funcionamento, segurança e integração entre frontend, backend e banco de dados.
+
+- Aprimoramento da versão mobile: continuar otimizando a interface para diferentes tamanhos de tela e dispositivos.
+
+##### Por fim, ressaltamos que não pretendemos dar continuidade ao desenvolvimento deste projeto, encerrando esta etapa com as funcionalidades implementadas e as melhorias futuras registradas apenas como possibilidades, sem previsão de implementação.
